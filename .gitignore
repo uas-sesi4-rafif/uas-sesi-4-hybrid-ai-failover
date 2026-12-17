@@ -1,0 +1,6 @@
+.env
+nginx/.htpasswd
+nginx/certs/*.pem
+nginx/certs/*.key
+__pycache__/
+*.pyc
